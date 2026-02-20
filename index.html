@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator | Calculate Your Exact Age</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator-card">
+            <h1 class="title">Age Calculator</h1>
+            
+            <!-- Date of Birth Input -->
+            <div class="input-group">
+                <label for="dob" class="input-label">📅 Select Your Date of Birth</label>
+                <input type="date" id="dob" class="date-input">
+            </div>
+            
+            <!-- Buttons -->
+            <div class="button-group">
+                <button class="btn btn-calculate" id="calculateBtn">Calculate Age</button>
+                <button class="btn btn-reset" id="resetBtn">Reset</button>
+            </div>
+            
+            <!-- Error Message -->
+            <div class="error-message" id="errorMessage"></div>
+            
+            <!-- Result Section -->
+            <div class="result-section" id="resultSection">
+                <div class="result-box">
+                    <span class="result-number" id="years">0</span>
+                    <span class="result-label">Years</span>
+                </div>
+                <div class="result-box">
+                    <span class="result-number" id="months">0</span>
+                    <span class="result-label">Months</span>
+                </div>
+                <div class="result-box">
+                    <span class="result-number" id="days">0</span>
+                    <span class="result-label">Days</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
